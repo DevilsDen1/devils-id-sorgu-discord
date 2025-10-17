@@ -7,6 +7,10 @@ node_modules/
 # Login logs (sensitive data)
 bilgi.sql
 
+# Data files (too large and sensitive)
+data.sql
+data/
+
 # Logs
 *.log
 npm-debug.log*
